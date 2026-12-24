@@ -10,6 +10,14 @@
 
 A one-page A4 resume for product managers and product owners in Sweden, Finland and across the Nordics. Three numbered product bets with the problem and the result come straight after the profile, followed by experience, skills, education and languages. Ink black with a tangerine accent, no photo, easy for applicant tracking systems and clear in black and white.
 
+## Who this is for
+
+A one-page A4 resume for product managers and product owners in Sweden, Finland and across the Nordics.
+
+## Keywords
+
+Roadmap resume template, Roadmap resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
